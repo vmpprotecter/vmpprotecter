@@ -1,12 +1,7 @@
 <div align="center">
 
 ```
-  ██████╗ ███████╗███████╗██████╗ ██╗     ██╗   ██╗███╗   ██╗
- ██╔═══██╗██╔════╝██╔════╝██╔══██╗██║     ██║   ██║████╗  ██║
- ██║   ██║█████╗  █████╗  ██████╔╝██║     ██║   ██║██╔██╗ ██║
- ██║   ██║██╔══╝  ██╔══╝  ██╔══██╗██║     ██║   ██║██║╚██╗██║
- ╚██████╔╝██║     ██║     ██║  ██║███████╗╚██████╔╝██║ ╚████║
-  ╚═════╝ ╚═╝     ╚═╝     ╚═╝  ╚═╝╚══════╝ ╚═════╝ ╚═╝  ╚═══╝
+ overlun overlun overlun overlun overlun overlun overlun overlun overlun overlun overlun overlun overlun overlun overlun overlun overlun overlun
 ```
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=28&duration=2500&pause=600&color=E63946&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=60&lines=reverse+engineer+%F0%9F%94%A7;binary+surgeon+%E2%9A%95%EF%B8%8F;building+what+others+can%27t+%F0%9F%9A%80" alt="Typing SVG" />
